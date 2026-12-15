@@ -19,14 +19,25 @@
 
 ---
 
-### 🌐 Connect with me
 <div align="center">
+
+### Connect with me
+
   <a href="https://www.linkedin.com/in/clarenchomba/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=linkedin&theme=dark" />
+      <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=linkedin&theme=light" />
+      <img alt="LinkedIn" src="https://skillicons.dev/icons?i=linkedin&theme=dark" height="48" />
+    </picture>
   </a>
   <a href="mailto:clarenchomba59@gmail.com" target="_blank">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=gmail&theme=dark" />
+      <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=gmail&theme=light" />
+      <img alt="Gmail" src="https://skillicons.dev/icons?i=gmail&theme=dark" height="48" />
+    </picture>
   </a>
+
 </div>
 
 ---
