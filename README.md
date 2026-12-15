@@ -7,20 +7,6 @@
 
 <div align="center">
 
-### Featured projects
-
-| Project | What it is | Built with |
-| --- | --- | --- |
-| [**The Flame Keepers**](https://github.com/Masalale/Chronicles-of-the-Lost-Dungeon) · [play](https://play.unity.com/en/games/d2e153d8-1e94-40e1-a4cc-b5c6a0ce87cf/the-flame-keepers) | Top-down 2D dungeon crawler where your torch is your health: every hit dims the room. | Unity, C# |
-| [**Arena Defender**](https://github.com/Masalale/arena_defender) | 2D wave survival shooter. Enemies pour in from every edge, faster each wave. | C#, MonoGame, .NET 9 |
-| [**NALA**](https://github.com/Masalale/nala-site) · [live](https://nalather.vercel.app) | Storefront for a Kenyan soap maker, with WhatsApp checkout and PDF invoices. | React, TypeScript, Tailwind, Convex |
-
-</div>
-
----
-
-<div align="center">
-
 ### Languages & Tools
 
 <picture>
