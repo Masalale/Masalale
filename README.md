@@ -10,9 +10,9 @@
 ### Languages & Tools
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,html,css,js,nodejs,react,jquery,express,flask,php,java,c,cs,unity,sqlite,mysql,docker,git,github,linux,vscode,androidstudio,figma&theme=dark&perline=12" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py,html,css,js,nodejs,react,jquery,express,flask,php,java,c,cs,unity,sqlite,mysql,docker,git,github,linux,vscode,androidstudio,figma&theme=light&perline=12" />
-  <img alt="Languages and tools" src="https://skillicons.dev/icons?i=py,html,css,js,nodejs,react,jquery,express,flask,php,java,c,cs,unity,sqlite,mysql,docker,git,github,linux,vscode,androidstudio,figma&theme=dark&perline=12" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py%2Chtml%2Ccss%2Cjs%2Cnodejs%2Creact%2Cjquery%2Cexpress%2Cflask%2Cphp%2Cjava%2Cc%2Ccs%2Cunity%2Csqlite%2Cmysql%2Cdocker%2Cgit%2Cgithub%2Clinux%2Cvscode%2Candroidstudio%2Cfigma&theme=dark&perline=12" />
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py%2Chtml%2Ccss%2Cjs%2Cnodejs%2Creact%2Cjquery%2Cexpress%2Cflask%2Cphp%2Cjava%2Cc%2Ccs%2Cunity%2Csqlite%2Cmysql%2Cdocker%2Cgit%2Cgithub%2Clinux%2Cvscode%2Candroidstudio%2Cfigma&theme=light&perline=12" />
+  <img alt="Languages and tools" src="https://skillicons.dev/icons?i=py%2Chtml%2Ccss%2Cjs%2Cnodejs%2Creact%2Cjquery%2Cexpress%2Cflask%2Cphp%2Cjava%2Cc%2Ccs%2Cunity%2Csqlite%2Cmysql%2Cdocker%2Cgit%2Cgithub%2Clinux%2Cvscode%2Candroidstudio%2Cfigma&theme=dark&perline=12" />
 </picture>
 
 </div>
